@@ -1,0 +1,1 @@
+"""Núcleo do ARAMind: IA, documentos, prompts e histórico local."""
